@@ -1,7 +1,7 @@
 ---
-name: criar-plataforma
+name: opalyx-forge
 description: >-
-  Método completo para criar uma plataforma SaaS do zero até o primeiro cliente, trabalhando com agentes de IA:
+  Opalyx Forge: método completo para criar uma plataforma SaaS do zero até o primeiro cliente, trabalhando com agentes de IA:
   escopo, base multiempresa em Next.js e Supabase, entrega por fatias com testes, revisão adversarial, painel do dono,
   Pix, WhatsApp, publicação na Vercel e memória do projeto. Use sempre que alguém quiser criar, começar, planejar ou
   estruturar um SaaS, sistema, plataforma, painel, ERP, CRM ou app para empresas ("quero criar um sistema para
@@ -10,7 +10,7 @@ description: >-
   site institucional ou ajuste pontual num projeto que não segue este método.
 ---
 
-# Criar plataforma
+# Opalyx Forge
 
 Este é o método usado na Opalyx para levar um SaaS da ideia ao ar com uma pessoa dirigindo e agentes de IA construindo.
 Traz só o que a Opalyx desenvolveu e usa nos próprios produtos. Se precisar de algo que não está aqui, resolva, mas diga ao dono que é escolha sua e registre em ADR.
