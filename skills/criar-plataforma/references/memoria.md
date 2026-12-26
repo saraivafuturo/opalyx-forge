@@ -44,7 +44,7 @@ node scripts/memoria.mjs check
 
 ## Operação
 
-- **Toda semana:** falhas de tarefas e integrações, avisos do Supabase, dependências com alerta de segurança, `NEEDS_OWNER_DECISION.md`.
+- **De tempos em tempos:** falhas de tarefas e integrações, avisos do Supabase, dependências com alerta de segurança, `NEEDS_OWNER_DECISION.md`.
 - **Pedido de cliente:** entenda o problema por trás dele. Serve a várias empresas? Vira fatia. Serve a uma só? É decisão do dono.
 - **Incidente:** pare o dano, corrija a causa, escreva o teste que teria pegado e registre.
 - **Cobrar que a memória seja atualizada:** rode `node scripts/memoria.mjs check` no fim da sessão. No Claude Code dá para automatizar com um hook `Stop`.

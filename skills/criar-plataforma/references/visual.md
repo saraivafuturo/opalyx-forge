@@ -8,7 +8,7 @@
 
 ## Ordem
 
-1. **Direção.** Nome, cores, tipografia, ícones e tom saem do produto e do público, não de um modelo. Mostre duas ou três opções no navegador e deixe o dono escolher. Registre em ADR e em `DESIGN.md`.
+1. **Direção.** Nome, cores, tipografia, ícones e tom saem do produto e do público, não de um modelo. Mostre no navegador e deixe o dono decidir. Registre em ADR e em `DESIGN.md`.
 2. **Sistema.** Tokens num lugar só, no `@theme` de `app/globals.css`. Um conjunto de botões, campos, cartões e tabelas em `src/ui`.
 3. **Peças.** Procure o componente pronto (React Bits, shadcn) antes de escrever. Confira peso, dependência nova, acessibilidade e movimento reduzido.
 4. **Movimento.** Uma escala de duração e curva para o projeto inteiro. O movimento explica o que mudou.

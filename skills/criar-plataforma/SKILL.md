@@ -13,6 +13,8 @@ description: >-
 # Criar plataforma
 
 Este é o método usado na Opalyx para levar um SaaS da ideia ao ar com uma pessoa dirigindo e agentes de IA construindo.
+Traz só o que a Opalyx desenvolveu e usa nos próprios produtos. Se precisar de algo que não está aqui, resolva, mas diga ao dono que é escolha sua e registre em ADR.
+
 Ele se apoia em três ideias:
 
 1. **O banco garante o que não pode falhar.** Isolamento entre empresas, dinheiro e regras críticas ficam no Postgres. Uma tela com bug não vaza dado nem cobra duas vezes.
@@ -92,7 +94,3 @@ Siga as referências da tabela. Dois pontos que costumam ser pulados e fazem fal
 ## Fim de cada sessão
 
 Rode as checagens, atualize `CURRENT_STATE.md`, registre decisão em ADR, escreva handoff se ficou algo aberto e commite a memória junto do código. `node scripts/memoria.mjs check` aponta o que faltou. Depois diga ao dono, em poucas linhas, o que mudou, o que não foi conferido e a única próxima decisão dele, se houver.
-
-## Adaptação
-
-Os padrões daqui são do Brasil: pt-BR, fuso de São Paulo, Pix, WhatsApp, LGPD, servidor em São Paulo. Se o público for outro, troque isso na ADR-001 e mantenha o resto. Se a pessoa já tem outra stack, o método continua valendo (escopo, fatias, revisão, memória); a base pronta é que não se aplica.

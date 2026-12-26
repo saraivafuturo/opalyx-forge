@@ -2,7 +2,7 @@
 
 ## O que é uma fatia
 
-Algo que um usuário consegue fazer do começo ao fim, em um a três dias de trabalho de agente ou menos. "Registrar a retirada do veículo" é fatia. "Criar todas as tabelas" não é.
+Algo que um usuário consegue fazer do começo ao fim. "Registrar a retirada do veículo" é fatia. "Criar todas as tabelas" não é.
 
 ## Sequência
 

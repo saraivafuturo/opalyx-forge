@@ -56,10 +56,10 @@ Nada disso é obrigatório. Sem uma ferramenta, faça a etapa à mão e siga.
 |---|---|---|
 | Pix e assinatura do SaaS | Woovi | uma conta, da plataforma |
 | Cobrança feita pelo cliente da plataforma | Mercado Pago | cada empresa conecta a própria conta |
-| WhatsApp | UAZAPI | não é a API oficial: há risco de bloqueio do número. A alternativa oficial é a WhatsApp Cloud API |
+| WhatsApp | UAZAPI | não é a API oficial: há risco de bloqueio do número |
 | E-mail transacional | Resend | exige domínio verificado |
 | CEP | ViaCEP | gratuito |
-| IA no produto | API da Anthropic | nasce desligada e com teto de custo |
+| IA no produto | API da Anthropic | nasce desligada por variável e com limite de tokens por resposta |
 
 ## Windows
 

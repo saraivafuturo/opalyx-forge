@@ -48,7 +48,7 @@ Use nomes diferentes no código e na tela para as duas.
 
 ## IA no produto
 
-Desligada por padrão, com teto de custo por empresa, sem dado pessoal desnecessário no prompt. O que a IA sugere passa pelas mesmas permissões e validações de um usuário.
+Desligada por padrão, com limite de tamanho da pergunta e de tokens da resposta, sem dado pessoal desnecessário no prompt. O que a IA sugere passa pelas mesmas permissões e validações de um usuário.
 
 ## Virada para o real
 

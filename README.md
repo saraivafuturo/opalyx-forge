@@ -1,6 +1,6 @@
 # Criar plataforma
 
-Uma skill para agentes de IA que leva um SaaS da ideia ao primeiro cliente. É o método que uso na [Opalyx](https://opalyx.online) para construir plataformas com Claude Code, sem equipe de engenharia, escrito para outras pessoas replicarem.
+Uma skill para agentes de IA que leva um SaaS da ideia ao primeiro cliente. É a maneira de construir plataformas que a [Opalyx](https://opalyx.online) desenvolveu, trabalhando com Claude Code e sem equipe de engenharia, escrita para outras pessoas replicarem. Não é uma coletânea de boas práticas: só entra o que é usado nos produtos da casa.
 
 Você diz o que quer criar. O agente conduz o escopo, monta a base, entrega função por função com testes, revisa o próprio trabalho e deixa tudo pronto para publicar. Você decide produto, dinheiro e marca.
 
@@ -56,13 +56,13 @@ São serviços e projetos de terceiros, com licenças e preços próprios. Este 
 
 ## Limites
 
-- Foi feito para SaaS vendido a empresas no Brasil. Para outro país, troque idioma, fuso, pagamento e lei de dados.
+- Foi feito para SaaS vendido a empresas no Brasil.
 - Regra jurídica, fiscal e de privacidade precisa de um profissional.
 - O agente erra. Revise antes de publicar, sobretudo o que mexe com dinheiro e dados pessoais.
 
 ## Contribuir
 
-Abra uma issue contando o que você tentou e onde o método falhou. Relato de uso vale mais que sugestão de função.
+Abra uma issue contando o que você tentou e onde o método falhou. O método só muda quando a Opalyx adota a mudança nos próprios produtos.
 
 ## Licença
 

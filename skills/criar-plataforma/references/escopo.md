@@ -15,7 +15,7 @@ Leve hipóteses e peça correção, em vez de um questionário. Faça uma pergun
 
 ## Pesquisa
 
-Olhe de três a cinco produtos parecidos por fontes públicas: site, central de ajuda, vídeos, avaliações e um teste legítimo. Anote funcionalidades, faixa de preço e reclamações recorrentes, porque a reclamação é onde se ganha. Copie só a ideia da funcionalidade. Material bruto de terceiros fica em `research/**/raw/`, que o Git ignora.
+Analise a fundo os produtos de referência do setor por fontes públicas: site, central de ajuda, vídeos, avaliações e um teste legítimo. Anote funcionalidades, faixa de preço e reclamações recorrentes, porque a reclamação é onde se ganha. Copie só a ideia da funcionalidade. Material bruto de terceiros fica em `research/**/raw/`, que o Git ignora.
 
 ## `docs/mvp-escopo.md`
 
