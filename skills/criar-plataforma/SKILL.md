@@ -45,6 +45,8 @@ Existe `.ai/START_HERE.md`? Leia-o, depois `CURRENT_STATE.md` e o handoff mais r
 | 8. Integrações e cobrança | um pagamento real foi conciliado sozinho | [integracoes.md](references/integracoes.md) |
 | 9. Operação | há cliente usando e rotina de manutenção | [memoria.md](references/memoria.md) |
 
+Se o escopo pedir saldo pré-pago, comissão, marca própria, link público, PWA, PDF, planilha, comando em aparelho ou API para terceiros, leia a seção correspondente de [recursos.md](references/recursos.md) antes da spec.
+
 A ordem tem motivo. Integração real vem tarde porque depende de conta, contrato e credencial: até lá, um mock atrás da mesma interface deixa o produto andar. O visual vem depois do ciclo central para não polir tela que vai mudar. Se o dono pedir outra ordem, siga a dele e registre.
 
 ## Fase 1: escopo
