@@ -1,0 +1,49 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# Um push novo no mesmo PR cancela a rodada anterior; em `main` toda rodada termina.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    env:
+      # Valores dummy só para o `next build` passar; nenhum aponta para um projeto real.
+      NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:54321
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_dummy_ci_key
+      # Fuso fixo: "hoje" e vencimentos são dia de calendário em São Paulo.
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  db:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          # Fixado, não `latest`: a 2.119.0 quebrou o `supabase db start` no runner.
+          # Mesma versão do devDependency `supabase` no package.json.
+          version: 2.118.0
+      - run: supabase db start
+      - run: supabase test db
+      # `--fail-on error`: sem ele o lint sai sempre com 0. Só `error` derruba a rodada até a primeira execução
+      # real mostrar quais avisos as funções security definer intencionais geram; depois dá para subir para `warning`.
+      - run: supabase db lint --level warning --fail-on error

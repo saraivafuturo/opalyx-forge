@@ -1,0 +1,24 @@
+/node_modules
+/coverage
+/.next/
+/out/
+/build
+.DS_Store
+*.pem
+npm-debug.log*
+.env
+.env.*
+!.env.example
+.vercel
+supabase/.temp
+supabase/.branches
+*.tsbuildinfo
+next-env.d.ts
+.claude/settings.local.json
+.claude/worktrees/
+graphify-out/*
+!graphify-out/GRAPH_REPORT.md
+!graphify-out/graph.json
+!graphify-out/wiki/
+# Pesquisa com material de terceiros: só local
+**/research/**/raw/
